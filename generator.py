@@ -13,7 +13,7 @@ import fitz
 
 ROOT = Path(__file__).resolve().parent
 PDF_PATH = ROOT / "占有部分(OCR).pdf"
-SITE_DIR = ROOT / "site"
+SITE_DIR = ROOT / "docs"
 ASSETS_DIR = SITE_DIR / "assets"
 PAGES_DIR = ASSETS_DIR / "pages"
 ORIGINAL_PDF = ASSETS_DIR / "original.pdf"
